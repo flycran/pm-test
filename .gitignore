@@ -1,0 +1,12 @@
+# Lock files
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+bun.lock
+
+# Node modules
+node_modules
+
+# Yarn
+.yarn/
+.pnp.*
